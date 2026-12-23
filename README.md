@@ -1,16 +1,11 @@
-## Hi there 👋
+👋 Hi, I'm VoidX
+👨‍💻 Minecraft Developer • 🔭 Web Creators
+🚧 Working on GamoCraft
+💻 Web Developer (Full-stack)
+📬 Connect wit me VoidX.dev
+🕹 Favorite Game Minecraft , Hollow knight
+☕Love For Coding & Hot Chocolate
+💻 My Skills
+Java MySQL HTML5 CSS3 JavaScript PHP Python Linux Git
 
-<!--
-**VoidX2019/VoidX2019** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Purple Like
